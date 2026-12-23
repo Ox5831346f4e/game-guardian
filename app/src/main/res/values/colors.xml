@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="x140n_void">#FF070A08</color>
+    <color name="x140n_surface">#FF0E1310</color>
+    <color name="x140n_neon_green">#FF00FF7F</color>
+    <color name="x140n_neon_cyan">#FF00E5B0</color>
+    <color name="x140n_border">#FF223027</color>
+    <color name="x140n_crimson">#FFFF3B5C</color>
+    <color name="x140n_amber">#FFFFB300</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">X140N Injector</string>
+    <string name="overlay_channel_name">X140N Floating Control</string>
+    <string name="overlay_channel_description">Persistent control service for the X140N Injector sandbox floating button.</string>
+    <string name="overlay_notification_title">X140N Control Active</string>
+    <string name="overlay_notification_running">Sandbox script running</string>
+    <string name="overlay_notification_stopped">Sandbox idle — tap to open</string>
+    <string name="overlay_action_stop">Stop</string>
+    <string name="overlay_action_open">Open</string>
+    <string name="sandbox_disclaimer">Mock sandbox only: scripts read and edit simulated values inside X140N Injector and never attach to or modify other apps.</string>
+    <string name="cd_floating_icon">X140N floating control button</string>
+    <string name="cd_hero_banner">X140N cyber circuit telemetry backdrop</string>
+    <string name="cd_app_emblem">X140N hexagon crosshair emblem</string>
+</resources>

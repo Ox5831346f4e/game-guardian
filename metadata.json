@@ -1,0 +1,6 @@
+{
+  "name": "X140N Injector",
+  "description": "Dark cyberpunk Android testing utility featuring a movable floating control overlay, safe sandboxed Lua script runner, mock memory inspector, SAF import, and HTTPS script downloader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
